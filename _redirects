@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves clean URLs and directory index files natively.
+# Add a rule here only for a real legacy path or cross-domain redirect.

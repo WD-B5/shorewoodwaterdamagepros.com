@@ -1,0 +1,20 @@
+{
+ "name": "Shorewood Water Damage Pros",
+ "short_name": "Shorewood WD Pros",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#120E0A",
+ "theme_color": "#120E0A",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
